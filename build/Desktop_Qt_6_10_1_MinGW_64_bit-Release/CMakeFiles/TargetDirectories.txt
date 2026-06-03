@@ -1,0 +1,5 @@
+D:/QT project Nastya/PriorityManager/build/Desktop_Qt_6_10_1_MinGW_64_bit-Release/CMakeFiles/TaskManager.dir
+D:/QT project Nastya/PriorityManager/build/Desktop_Qt_6_10_1_MinGW_64_bit-Release/CMakeFiles/edit_cache.dir
+D:/QT project Nastya/PriorityManager/build/Desktop_Qt_6_10_1_MinGW_64_bit-Release/CMakeFiles/rebuild_cache.dir
+D:/QT project Nastya/PriorityManager/build/Desktop_Qt_6_10_1_MinGW_64_bit-Release/CMakeFiles/TaskManager_autogen_timestamp_deps.dir
+D:/QT project Nastya/PriorityManager/build/Desktop_Qt_6_10_1_MinGW_64_bit-Release/CMakeFiles/TaskManager_autogen.dir

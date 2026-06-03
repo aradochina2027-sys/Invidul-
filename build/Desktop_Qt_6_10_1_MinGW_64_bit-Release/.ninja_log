@@ -1,0 +1,11 @@
+# ninja log v6
+3	531	8021926433289520	TaskManager_autogen/timestamp	fec68be6db8767e
+3	531	8021926433289520	TaskManager_autogen/mocs_compilation.cpp	fec68be6db8767e
+3	531	8021926433289520	D:/QT project Nastya/PriorityManager/build/Desktop_Qt_6_10_1_MinGW_64_bit-Release/TaskManager_autogen/timestamp	fec68be6db8767e
+3	531	8021926433289520	D:/QT project Nastya/PriorityManager/build/Desktop_Qt_6_10_1_MinGW_64_bit-Release/TaskManager_autogen/mocs_compilation.cpp	fec68be6db8767e
+552	2492	8021926434119719	CMakeFiles/TaskManager.dir/SettingsDialog.cpp.obj	dc609ef6a8295641
+539	2520	8021926433989678	CMakeFiles/TaskManager.dir/main.cpp.obj	75817872db2a3b5b
+548	2652	8021926434079701	CMakeFiles/TaskManager.dir/TaskDialog.cpp.obj	3e004e53f15ce068
+535	2741	8021926433949667	CMakeFiles/TaskManager.dir/TaskManager_autogen/mocs_compilation.cpp.obj	233c746e81557d03
+544	2888	8021926434039695	CMakeFiles/TaskManager.dir/mainwindow.cpp.obj	c4fafec912783556
+2888	3020	8021926457478593	TaskManager.exe	b6365b1653e60446

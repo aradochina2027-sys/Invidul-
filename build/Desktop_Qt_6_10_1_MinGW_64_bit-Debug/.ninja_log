@@ -1,0 +1,45 @@
+# ninja log v6
+21	478	8021889886806181	TaskManager_autogen/timestamp	6b9557d927ab9768
+21	478	8021889886806181	TaskManager_autogen/mocs_compilation.cpp	6b9557d927ab9768
+479	3267	8021889887407129	CMakeFiles/TaskManager.dir/TaskManager_autogen/mocs_compilation.cpp.obj	78f3f6d5d0b60e34
+21	478	8021889886806181	D:/QT project Nastya/PriorityManager/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/TaskManager_autogen/timestamp	6b9557d927ab9768
+490	3191	8021889887512175	CMakeFiles/TaskManager.dir/TaskDialog.cpp.obj	5c315fb541ee37ad
+21	478	8021889886806181	D:/QT project Nastya/PriorityManager/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/TaskManager_autogen/mocs_compilation.cpp	6b9557d927ab9768
+175	2076	8021887935115854	CMakeFiles/TaskManager.dir/SettingsDialog.cpp.obj	13786916a199f463
+483	2928	8021889887442150	CMakeFiles/TaskManager.dir/main.cpp.obj	b283d4b42919aade
+525	3496	8021887005256030	CMakeFiles/TaskManager.dir/mainwindow.cpp.obj	c766493f34707c94
+2076	2365	8021887954127750	TaskManager.exe	b683dcb28c4fbab9
+4	445	8021891700969178	TaskManager_autogen/timestamp	6b9557d927ab9768
+4	445	8021891700969178	TaskManager_autogen/mocs_compilation.cpp	6b9557d927ab9768
+4	445	8021891700969178	D:/QT project Nastya/PriorityManager/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/TaskManager_autogen/timestamp	6b9557d927ab9768
+4	445	8021891700969178	D:/QT project Nastya/PriorityManager/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/TaskManager_autogen/mocs_compilation.cpp	6b9557d927ab9768
+453	2926	8021891701645943	CMakeFiles/TaskManager.dir/main.cpp.obj	b283d4b42919aade
+23	536	8021892462193447	TaskManager_autogen/timestamp	6b9557d927ab9768
+23	536	8021892462193447	TaskManager_autogen/mocs_compilation.cpp	6b9557d927ab9768
+23	536	8021892462193447	D:/QT project Nastya/PriorityManager/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/TaskManager_autogen/timestamp	6b9557d927ab9768
+23	536	8021892462193447	D:/QT project Nastya/PriorityManager/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/TaskManager_autogen/mocs_compilation.cpp	6b9557d927ab9768
+541	3568	8021892462871321	CMakeFiles/TaskManager.dir/main.cpp.obj	b283d4b42919aade
+553	3650	8021892462991077	CMakeFiles/TaskManager.dir/SettingsDialog.cpp.obj	13786916a199f463
+548	3920	8021892462942809	CMakeFiles/TaskManager.dir/TaskDialog.cpp.obj	5c315fb541ee37ad
+537	3939	8021892462831317	CMakeFiles/TaskManager.dir/TaskManager_autogen/mocs_compilation.cpp.obj	78f3f6d5d0b60e34
+544	4158	8021892462901328	CMakeFiles/TaskManager.dir/mainwindow.cpp.obj	c766493f34707c94
+4158	4521	8021892499044705	TaskManager.exe	b683dcb28c4fbab9
+23	476	8021893662198815	TaskManager_autogen/timestamp	6b9557d927ab9768
+23	476	8021893662198815	TaskManager_autogen/mocs_compilation.cpp	6b9557d927ab9768
+23	476	8021893662198815	D:/QT project Nastya/PriorityManager/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/TaskManager_autogen/timestamp	6b9557d927ab9768
+23	476	8021893662198815	D:/QT project Nastya/PriorityManager/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/TaskManager_autogen/mocs_compilation.cpp	6b9557d927ab9768
+480	2723	8021893662885913	CMakeFiles/TaskManager.dir/main.cpp.obj	b283d4b42919aade
+487	2731	8021893662950606	CMakeFiles/TaskManager.dir/SettingsDialog.cpp.obj	13786916a199f463
+477	3027	8021893662845656	CMakeFiles/TaskManager.dir/TaskManager_autogen/mocs_compilation.cpp.obj	78f3f6d5d0b60e34
+483	3232	8021893662915920	CMakeFiles/TaskManager.dir/mainwindow.cpp.obj	c766493f34707c94
+3232	3523	8021893690405761	TaskManager.exe	b683dcb28c4fbab9
+22	496	8021894760309420	TaskManager_autogen/timestamp	6b9557d927ab9768
+22	496	8021894760309420	TaskManager_autogen/mocs_compilation.cpp	6b9557d927ab9768
+22	496	8021894760309420	D:/QT project Nastya/PriorityManager/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/TaskManager_autogen/timestamp	6b9557d927ab9768
+22	496	8021894760309420	D:/QT project Nastya/PriorityManager/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/TaskManager_autogen/mocs_compilation.cpp	6b9557d927ab9768
+501	2898	8021894760968464	CMakeFiles/TaskManager.dir/main.cpp.obj	b283d4b42919aade
+511	3056	8021894761068493	CMakeFiles/TaskManager.dir/SettingsDialog.cpp.obj	13786916a199f463
+507	3285	8021894761027695	CMakeFiles/TaskManager.dir/TaskDialog.cpp.obj	5c315fb541ee37ad
+497	3324	8021894760928449	CMakeFiles/TaskManager.dir/TaskManager_autogen/mocs_compilation.cpp.obj	78f3f6d5d0b60e34
+504	3420	8021894760998473	CMakeFiles/TaskManager.dir/mainwindow.cpp.obj	c766493f34707c94
+3420	3688	8021894790163468	TaskManager.exe	b683dcb28c4fbab9
